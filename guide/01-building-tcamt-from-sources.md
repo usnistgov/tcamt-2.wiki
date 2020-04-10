@@ -121,8 +121,7 @@ Git clone.
 
 ```
 $ git clone https://github.com/usnistgov/tcamt-2.git
-$ cd newTCAMT
-$ git checkout test
+$ cd tcamt-2
 ```
 
 ## Frontend Development
