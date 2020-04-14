@@ -78,13 +78,13 @@ Install **MongoDB** with package manager. It is the main database for IGAMT, old
 
 ```
 $ brew tap mongodb/brew
-$ brew install mongodb-community@4.2
+$ brew install mongodb-community
 ```
 
 Start MongoDB-Server. **Note that it is persistent after rebooting**.
 
 ```
-$ brew services start mongodb-community@4.2
+$ brew services start mongodb-community
 ```
 
 Make sure the MongoDB-Server is started.
@@ -348,8 +348,8 @@ $ brew services stop mysql@5.7
 $ brew uninstall mysql@5.7
 $ rm -Rf /usr/local/var/mysql
 $ rm -Rf /usr/local/etc/my.cnf*
-$ brew services stop mongodb-community@4.2
-$ brew uninstall mongodb-community@4.2
+$ brew services stop mongodb-community
+$ brew uninstall mongodb-community
 $ brew uninstall tomcat
 $ brew uninstall maven
 $ brew cask uninstall adoptopenjdk8
