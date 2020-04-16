@@ -121,6 +121,18 @@ $ npm -v
 6.14.4
 ```
 
+#### Install Ruby for using Compass
+
+**Compass** is an open source CSS Authoring Framework and it is used by both old-IGAMT and TCAMT.
+
+To use Compass, we need to install **Ruby** like the following:
+
+```
+$ sudo apt-get install ruby-full ruby-compass
+```
+
+This should install the latest Ruby version.
+
 #### Install Bower
 
 **Bower** is a package manager for the web. To install bower open terminal and type the following command.
@@ -135,18 +147,6 @@ To check which version of bower is installed type the following command in the t
 $ bower -v
 1.8.8
 ```
-
-#### Install Ruby for using Compass
-
-**Compass** is an open source CSS Authoring Framework and it is used by both old-IGAMT and TCAMT.
-
-To use Compass, we need to install **Ruby** like the following:
-
-```
-$ sudo apt-get install ruby-full
-```
-
-This should install the latest Ruby version.
 
 #### Install Grunt
 
