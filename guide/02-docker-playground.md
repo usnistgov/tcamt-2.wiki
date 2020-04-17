@@ -86,7 +86,7 @@ d910f34eda52        acetcom/hl7-tcamt    "docker-entrypoint.s…"   5 minutes ag
 b60f6573da26        mongo                "docker-entrypoint.s…"   6 minutes ago       Up 6 minutes                0.0.0.0:27017->27017/tcp            hl7-mongodb
 ```
 
-Remove the current(**tcamt**) container.
+Remove the **tcamt** container that has already **exited**.
 ```
 $ docker rm $(docker ps -qa --no-trunc --filter "status=exited")
 d910f34eda52e77fcf87c7d55fcdac6ef42865cde2c859a8751efe6c2f082089
