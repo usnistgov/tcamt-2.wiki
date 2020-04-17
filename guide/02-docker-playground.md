@@ -101,14 +101,32 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 b60f6573da26        mongo               "docker-entrypoint.s…"   7 minutes ago       Up 7 minutes        0.0.0.0:27017->27017/tcp            hl7-mongodb
 ```
 
-Stop **mongodb**/**auth** containers, and remove them.
+Stop **mongodb**/**auth** containers.
 ```
 $ docker-compose down
 Stopping docker_auth_1 ... done
 Stopping hl7-mongodb   ... done
+```
+
+Check docker container status.
+```
+$ docker ps -a
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                       PORTS               NAMES
+de7d47c67bcb        acetcom/hl7-auth    "docker-entrypoint.s…"   21 seconds ago      Exited (143) 2 seconds ago                       docker_auth_1
+d242d678e55b        mongo               "docker-entrypoint.s…"   22 seconds ago      Exited (0) 2 seconds ago  
+```
+
+Remove the all container. 
+```
+$ docker-compose down
 Removing docker_auth_1 ... done
 Removing hl7-mongodb   ... done
 Removing network docker_default
+```
+
+Check docker container status again.
+$ docker ps -a
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                       PORTS               NAMES
 ```
 
 ## Docker Developement Environment
