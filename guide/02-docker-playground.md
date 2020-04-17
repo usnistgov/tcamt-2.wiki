@@ -101,7 +101,7 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 b60f6573da26        mongo               "docker-entrypoint.s…"   7 minutes ago       Up 7 minutes        0.0.0.0:27017->27017/tcp            hl7-mongodb
 ```
 
-Stop and remove **mongodb**/**auth** containers.
+Stop **mongodb**/**auth** containers, and remove them.
 ```
 $ docker-compose down
 Stopping docker_auth_1 ... done
