@@ -116,7 +116,7 @@ de7d47c67bcb        acetcom/hl7-auth    "docker-entrypoint.s…"   21 seconds ag
 d242d678e55b        mongo               "docker-entrypoint.s…"   22 seconds ago      Exited (0) 2 seconds ago  
 ```
 
-Remove the all container. 
+Remove all containers. 
 ```
 $ docker-compose down
 Removing docker_auth_1 ... done
@@ -124,7 +124,8 @@ Removing hl7-mongodb   ... done
 Removing network docker_default
 ```
 
-Check docker container status again.
+Now, all containers were stopped and removed.
+```
 $ docker ps -a
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                       PORTS               NAMES
 ```
