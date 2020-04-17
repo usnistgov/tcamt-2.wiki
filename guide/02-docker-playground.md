@@ -103,7 +103,7 @@ b60f6573da26        mongo               "docker-entrypoint.s…"   7 minutes ago
 
 Stop **mongodb**/**auth** containers.
 ```
-$ docker-compose down
+$ docker-compose stop
 Stopping docker_auth_1 ... done
 Stopping hl7-mongodb   ... done
 ```
