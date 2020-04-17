@@ -76,7 +76,7 @@ $ mongo
 [INFO] ------------------------------------------------------------------------
 ```
 
-See the container status.
+See the container **STATUS**.
 ```
 $ docker ps -a
 CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS                      PORTS                               NAMES
@@ -93,7 +93,7 @@ d910f34eda52e77fcf87c7d55fcdac6ef42865cde2c859a8751efe6c2f082089
 068dc1ea550939c166d739ebb10c8f1638627ff11d9a563014f3aded205573ca
 ```
 
-See the container status again.
+See the container **STATUS** again.
 ```
 $ docker ps -a
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                               NAMES
@@ -108,7 +108,7 @@ Stopping docker_auth_1 ... done
 Stopping hl7-mongodb   ... done
 ```
 
-Check docker container status.
+Check docker container STATUS.
 ```
 $ docker ps -a
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                       PORTS               NAMES
@@ -197,7 +197,7 @@ Finish **dev** container
 acetcom@e82197aa9ed4:~/git/tcamt-2/webapp$ exit
 ```
 
-See the container status.
+See the container STATUS.
 ```
 $ docker ps -a
 CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS                     PORTS                               NAMES
