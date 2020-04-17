@@ -151,7 +151,6 @@ Git clone.
 ```
 acetcom@e82197aa9ed4:~$ mkdir git
 acetcom@e82197aa9ed4:~$ cd git
-acetcom@e82197aa9ed4:~$ cd git
 acetcom@e82197aa9ed4:~/git$ git clone https://github.com/usnistgov/hl7-auth
 acetcom@e82197aa9ed4:~/git$ git clone https://github.com/usnistgov/tcamt-2
 ```
