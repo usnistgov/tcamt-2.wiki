@@ -259,7 +259,7 @@ acetcom/hl7-common   latest              157eb7d84eb7        20 minutes ago     
 mongo                latest              c5e5843d9f5f        3 weeks ago         387MB
 ```
 
-Remove All images.
+Remove all images.
 ```
 $ docker rmi $(docker images -q)
 ```
