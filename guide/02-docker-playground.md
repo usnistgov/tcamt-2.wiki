@@ -39,7 +39,7 @@ b60f6573da26        mongo                "docker-entrypoint.s…"   5 minutes ag
 ```
 
 #### Getting MongoDB with importing data
-And then, import a default data using MongoDB Client program.
+Import a default data using MongoDB Client program.
 ```
 $ mongodump --out=/tmp/dump/
 
