@@ -19,7 +19,7 @@ $ git checkout sso
 $ cd docker
 ```
 
-The easiest way to start **TCAMT** is as below. It will take some time to install and configure hl7-auth, frontend, and backend.
+The easiest way to start **TCAMT** is as below. It will take some time to install and configure auth, frontend, and backend.
 ```
 $ docker-compose run -p 8080:8080 tcamt
 ...
@@ -156,13 +156,13 @@ acetcom@e82197aa9ed4:~/git$ git clone https://github.com/usnistgov/hl7-auth
 acetcom@e82197aa9ed4:~/git$ git clone https://github.com/usnistgov/tcamt-2
 ```
 
-Install **hl7-auth** module to the maven repository.
+Install **auth** module to the maven repository.
 ```
 acetcom@e82197aa9ed4:~/git$ cd hl7-auth
 acetcom@e82197aa9ed4:~/git/hl7-auth$ mvn install
 ```
 
-Build **tcamt-2** frontend.
+Build **tcamt** frontend.
 ```
 acetcom@e82197aa9ed4:~/git/hl7-auth$ cd ../tcamt-2/
 acetcom@e82197aa9ed4:~/git/tcamt-2$ git checkout sso
@@ -172,7 +172,7 @@ acetcom@e82197aa9ed4:~/git/tcamt-2/frontend$ npm install
 acetcom@e82197aa9ed4:~/git/tcamt-2/frontend$ grunt build
 ```
 
-Install **tcamt-2** module to the maven repository.
+Install **tcamt** module to the maven repository.
 ```
 acetcom@e82197aa9ed4:~/git/tcamt-2/frontend$ cd ..
 acetcom@e82197aa9ed4:~/git/tcamt-2$ mvn install -Dspring.data.mongodb.host=mongodb
