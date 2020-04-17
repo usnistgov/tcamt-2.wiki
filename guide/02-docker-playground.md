@@ -156,7 +156,7 @@ acetcom@e82197aa9ed4:~/git$ git clone https://github.com/usnistgov/hl7-auth
 acetcom@e82197aa9ed4:~/git$ git clone https://github.com/usnistgov/tcamt-2
 ```
 
-Install **hl-auth** module to the maven repository.
+Install **hl7-auth** module to the maven repository.
 ```
 acetcom@e82197aa9ed4:~/git$ cd hl7-auth
 acetcom@e82197aa9ed4:~/git/hl7-auth$ mvn install
