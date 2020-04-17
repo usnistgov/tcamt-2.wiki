@@ -38,7 +38,7 @@ d910f34eda52        acetcom/hl7-tcamt    "docker-entrypoint.s…"   4 minutes ag
 b60f6573da26        mongo                "docker-entrypoint.s…"   5 minutes ago       Up 5 minutes               0.0.0.0:27017->27017/tcp                      hl7-mongodb
 ```
 
-#### Getting MongoDB with importing data
+#### Setting up MongoDB
 Import a default data using MongoDB Client program.
 ```
 $ mongodump --out=/tmp/dump/
