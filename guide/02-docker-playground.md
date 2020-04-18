@@ -21,21 +21,21 @@ $ cd docker
 
 The easiest way to start **TCAMT** is as below. It will take some time to install and configure auth, frontend, and backend.
 ```
-$ docker-compose run -p 8080:8080 tcamt
+$ docker-compose up tcamt
 ...
 ...
-2020-04-17 14:23:20.165  INFO 86 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
-2020-04-17 14:23:20.167  INFO 86 --- [  restartedMain] g.n.h.hl7.tcamt.webapp.TcamtApplication  : Started TcamtApplication in 2.174 seconds (JVM running for 2.427)
+tcamt_1    | 2020-04-18 14:03:14.623  INFO 87 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+tcamt_1    | 2020-04-18 14:03:14.625  INFO 87 --- [  restartedMain] g.n.h.hl7.tcamt.webapp.TcamtApplication  : Started TcamtApplication in 2.237 seconds (JVM running for 2.506)
 ```
 
 Check if the docker container is running
 ```
 $ docker ps -a
-CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS                     PORTS                                         NAMES
-d910f34eda52        acetcom/hl7-tcamt    "docker-entrypoint.s…"   4 minutes ago       Up 4 minutes               8090/tcp, 0.0.0.0:8080->8080/tcp, 27017/tcp   docker_tcamt_run_4b4f332f5746
-2b0b8964755a        acetcom/hl7-auth     "docker-entrypoint.s…"   5 minutes ago       Up 5 minutes               0.0.0.0:8090->8090/tcp, 27017/tcp             docker_auth_1
-068dc1ea5509        acetcom/hl7-common   "docker-entrypoint.s…"   5 minutes ago       Exited (0) 5 minutes ago                                                 docker_common_1
-b60f6573da26        mongo                "docker-entrypoint.s…"   5 minutes ago       Up 5 minutes               0.0.0.0:27017->27017/tcp                      hl7-mongodb
+CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS                      PORTS                                         NAMES
+a985c185f63f        acetcom/hl7-tcamt    "docker-entrypoint.s…"   42 seconds ago      Up 41 seconds               8090/tcp, 0.0.0.0:8080->8080/tcp, 27017/tcp   docker_tcamt_1
+bceafbc96a48        acetcom/hl7-auth     "docker-entrypoint.s…"   42 seconds ago      Up 42 seconds               0.0.0.0:8090->8090/tcp, 27017/tcp             docker_auth_1
+23c3faca9ae8        acetcom/hl7-common   "docker-entrypoint.s…"   43 seconds ago      Exited (0) 42 seconds ago                                                 docker_common_1
+491cb7521130        mongo                "docker-entrypoint.s…"   43 seconds ago      Up 43 seconds               0.0.0.0:27017->27017/tcp                      hl7-mongodb
 ```
 
 #### Setting up MongoDB
@@ -66,24 +66,18 @@ $ mongo
 
 **Ctrl^C** stops the current container. 
 ```
-^C
-2020-04-17 14:27:59.246  INFO 86 --- [extShutdownHook] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  04:43 min
-[INFO] Finished at: 2020-04-17T14:27:59Z
-[INFO] ------------------------------------------------------------------------
+^CGracefully stopping... (press Ctrl+C again to force)
+Stopping docker_tcamt_1  ... done
 ```
 
 See the container **STATUS**.
 ```
 $ docker ps -a
-CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS                      PORTS                               NAMES
-d910f34eda52        acetcom/hl7-tcamt    "docker-entrypoint.s…"   5 minutes ago       Exited (0) 28 seconds ago                                       docker_tcamt_run_4b4f332f5746
-2b0b8964755a        acetcom/hl7-auth     "docker-entrypoint.s…"   6 minutes ago       Up 6 minutes                0.0.0.0:8090->8090/tcp, 27017/tcp   docker_auth_1
-068dc1ea5509        acetcom/hl7-common   "docker-entrypoint.s…"   6 minutes ago       Exited (0) 6 minutes ago                                        docker_common_1
-b60f6573da26        mongo                "docker-entrypoint.s…"   6 minutes ago       Up 6 minutes                0.0.0.0:27017->27017/tcp            hl7-mongodb
+CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS                        PORTS                               NAMES
+a985c185f63f        acetcom/hl7-tcamt    "docker-entrypoint.s…"   4 minutes ago       Exited (137) 22 seconds ago                                       docker_tcamt_1
+bceafbc96a48        acetcom/hl7-auth     "docker-entrypoint.s…"   4 minutes ago       Up 4 minutes                  0.0.0.0:8090->8090/tcp, 27017/tcp   docker_auth_1
+23c3faca9ae8        acetcom/hl7-common   "docker-entrypoint.s…"   4 minutes ago       Exited (0) 4 minutes ago                                          docker_common_1
+491cb7521130        mongo                "docker-entrypoint.s…"   4 minutes ago       Up 4 minutes                  0.0.0.0:27017->27017/tcp            hl7-mongodb
 ```
 
 Remove the **tcamt** container that has already **exited**.
@@ -97,8 +91,8 @@ See the container **STATUS** again.
 ```
 $ docker ps -a
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                               NAMES
-2b0b8964755a        acetcom/hl7-auth    "docker-entrypoint.s…"   7 minutes ago       Up 7 minutes        0.0.0.0:8090->8090/tcp, 27017/tcp   docker_auth_1
-b60f6573da26        mongo               "docker-entrypoint.s…"   7 minutes ago       Up 7 minutes        0.0.0.0:27017->27017/tcp            hl7-mongodb
+bceafbc96a48        acetcom/hl7-auth    "docker-entrypoint.s…"   4 minutes ago       Up 4 minutes        0.0.0.0:8090->8090/tcp, 27017/tcp   docker_auth_1
+491cb7521130        mongo               "docker-entrypoint.s…"   4 minutes ago       Up 4 minutes        0.0.0.0:27017->27017/tcp            hl7-mongodb
 ```
 
 Stop **mongodb**/**auth** containers.
@@ -112,8 +106,8 @@ Check docker container STATUS.
 ```
 $ docker ps -a
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                       PORTS               NAMES
-de7d47c67bcb        acetcom/hl7-auth    "docker-entrypoint.s…"   21 seconds ago      Exited (143) 2 seconds ago                       docker_auth_1
-d242d678e55b        mongo               "docker-entrypoint.s…"   22 seconds ago      Exited (0) 2 seconds ago  
+bceafbc96a48        acetcom/hl7-auth    "docker-entrypoint.s…"   5 minutes ago       Exited (143) 2 seconds ago                       docker_auth_1
+491cb7521130        mongo               "docker-entrypoint.s…"   5 minutes ago       Exited (0) 2 seconds ago                         hl7-mongodb
 ```
 
 Remove all containers. 
